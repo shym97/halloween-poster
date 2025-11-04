@@ -1,0 +1,80 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+  padding: 20px;
+  background: #b54e00;
+  background: linear-gradient(90deg, rgba(181, 78, 0, 1) 24%, rgba(119, 0, 166, 1) 100%);
+  
+}
+
+h1 {
+  font-family: 'Eater', cursive;
+  color: #ff9500;
+  text-shadow: 0 0 15px #ff3300;
+  letter-spacing: 3px;
+  font-size: 45px;
+}
+
+.poster {
+  border: 4px solid orange;
+  padding: 20px;
+  margin: 40px auto;
+  width: 60%;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 0 20px orange;
+}
+
+footer {
+  margin-top: 50px;
+  font-size: 14px;
+  color: #ccc;
+  font-family: 'Playfair Display';
+}
+.blinky {
+    animation-name: blinky;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes blinky {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
+#hohoho {
+    font-family: 'Eater';
+    font-size: 14px;
+    color: transparent;
+    background-image: linear-gradient(to right, #fffcf9 , rgb(152, 146, 140));
+    background-clip: text;
+}
+#candy {
+    font-family: 'Playfair Display';
+    color: #ccc;
+    font-size: 19px;
+}
+h2 {
+    font-family: 'Playfair Display';
+    color: #ccc;
+    font-size: 25px;
+}
+#jack {
+    display: flex;
+    justify-content: center;
+    width: 300px;
+    height: 350px;
+    margin-left: 550px;
+    border: 4px solid orange;
+    border-radius: 15px;
+    box-shadow: 0 0 20px orange;
+}
